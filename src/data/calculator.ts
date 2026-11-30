@@ -3,12 +3,12 @@
 import { getPriceForWeightAndPartition, calculateVolumetricWeight } from './prices'
 
 // 默认燃油费率（从DHL官网获取）
-// 当前按 11月 23-29, 2026 费率自动更新
+// 当前按 11月 30-12月 6, 2026 费率自动更新
 export const DEFAULT_FUEL_SURCHARGE: FuelSurcharge = {
-  rate: 0.4925, // 49.25% (11月 23-29, 2026)
-  validFrom: '2026-11-23',
-  validTo: '2026-11-29',
-  lastUpdated: '2026-11-23T13:32:39.609382'
+  rate: 0.4800, // 48.00% (11月 30-12月 6, 2026)
+  validFrom: '2026-11-30',
+  validTo: '2026-12-06',
+  lastUpdated: '2026-11-30T08:49:03.949829'
 }
 
 // 旺季附加费见 ./peakSurcharge.ts（按目的地分区计价，75折，2026-10-01 至 2027-02-05）
